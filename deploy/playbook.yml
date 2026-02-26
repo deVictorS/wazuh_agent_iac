@@ -1,0 +1,8 @@
+- name: Deploy dos Agentes Wazuh
+  hosts: pcs_windows
+  tasks:
+
+  - name:
+    win_package:
+    path: https://packages.wazuh.com/4.x/windows/wazuh-agent-4.7.2-1.msi
+    arguments: 'ADDRESS="10.0.0.3" WAZUH_REGISTRATION_SERVER="10.0.0.3" /q'

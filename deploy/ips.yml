@@ -1,0 +1,8 @@
+plugin: microsoft.ad.ldap
+server: 10.0.0.3
+username: Administrator@VIRTUS.LOCAL
+password: Virtus@AD2026
+search_base: "CN=Computers,DC=VIRTUS,DC=LOCAL"
+attributes:
+  - name
+  - ipHostNumber
